@@ -1,0 +1,33 @@
+dataset,seed,model,ranking_pool,HR@10,NDCG@10,MRR
+Beauty,42,Decay (365d),catalog,0.06068,0.03180,0.02930
+Beauty,42,Decay (365d),sampled,0.49126,0.33308,0.30102
+Beauty,42,Gap + Decay (365d),catalog,0.05867,0.02952,0.02710
+Beauty,42,Gap + Decay (365d),sampled,0.49832,0.33736,0.30416
+Beauty,42,Gap Add,catalog,0.05625,0.02905,0.02694
+Beauty,42,Gap Add,sampled,0.49202,0.33208,0.29939
+Beauty,42,Original SASRec,catalog,0.05782,0.02965,0.02724
+Beauty,42,Original SASRec,sampled,0.49264,0.33131,0.29837
+Toys,42,Calendar grid (24d),sampled,0.48770,0.32560,0.29210
+Toys,42,Causal FFT,catalog,0.06779,0.03776,0.03415
+Toys,42,Causal FFT,sampled,0.49356,0.32880,0.29498
+Toys,42,Decay (365d),catalog,0.06841,0.03757,0.03391
+Toys,42,Decay (365d),sampled,0.48965,0.32962,0.29702
+Toys,42,Drift-Adaptive,catalog,0.06630,0.03744,0.03455
+Toys,42,Drift-Adaptive,sampled,0.49088,0.33183,0.29947
+Toys,42,FMLP-Rec,catalog,0.06908,0.03898,0.03567
+Toys,42,FMLP-Rec,sampled,0.49021,0.33199,0.30012
+Toys,42,FMLP-Rec --no_filters,sampled,0.46220,0.30790,0.27810
+Toys,42,Gap + Decay (365d),catalog,0.06960,0.03872,0.03548
+Toys,42,Gap + Decay (365d),sampled,0.49542,0.33576,0.30327
+Toys,42,Gap Add,sampled,0.49350,0.33170,0.29860
+Toys,42,Gap Concat,sampled,0.46700,0.29980,0.26600
+Toys,42,Original SASRec,catalog,0.06506,0.03555,0.03207
+Toys,42,Original SASRec,sampled,0.49392,0.32851,0.29481
+Toys,43,FMLP-Rec,catalog,0.06893,0.03879,0.03539
+Toys,43,FMLP-Rec,sampled,0.49351,0.33030,0.29679
+Toys,43,Gap + Decay (365d),catalog,0.06970,0.03862,0.03511
+Toys,43,Gap + Decay (365d),sampled,0.49176,0.33371,0.30171
+Toys,44,FMLP-Rec,catalog,0.06748,0.03753,0.03444
+Toys,44,FMLP-Rec,sampled,0.49526,0.33533,0.30247
+Toys,44,Gap + Decay (365d),catalog,0.06790,0.03772,0.03429
+Toys,44,Gap + Decay (365d),sampled,0.49176,0.33168,0.29934
