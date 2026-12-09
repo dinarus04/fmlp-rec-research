@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Local configuration and logs
+.env
+*.log
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+
+# Training artifacts and large local checkpoints
+output/*.pt
+output/*.txt
+output/*.pth
+output/*.ckpt
+docs/
+
+# Temporary exports
+*.tmp
+*.swp
+~$*
